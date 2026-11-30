@@ -28,24 +28,28 @@ These are the main tools I have developed for meta-omics analyses:
 #### Finally, some metrics about my coding routine:
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C154%20hrs%2048%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2041%20mins-blue?style=flat)
+
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1976 commits        ██████░░░░░░░░░░░░░░░░░░░   24.28 % 
-🌆 Daytime                4201 commits        █████████████░░░░░░░░░░░░   51.62 % 
-🌃 Evening                1523 commits        █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
-🌙 Night                  439 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
+🌞 Morning                1981 commits        ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
+🌆 Daytime                4205 commits        █████████████░░░░░░░░░░░░   51.59 % 
+🌃 Evening                1525 commits        █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
+🌙 Night                  440 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.40 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1398 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.18 % 
-Tuesday                  1931 commits        ██████░░░░░░░░░░░░░░░░░░░   23.73 % 
-Wednesday                2054 commits        ██████░░░░░░░░░░░░░░░░░░░   25.24 % 
-Thursday                 1129 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.87 % 
-Friday                   1059 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
+Monday                   1399 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
+Tuesday                  1936 commits        ██████░░░░░░░░░░░░░░░░░░░   23.75 % 
+Wednesday                2057 commits        ██████░░░░░░░░░░░░░░░░░░░   25.24 % 
+Thursday                 1130 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.86 % 
+Friday                   1060 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.00 % 
 Saturday                 57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
-Sunday                   511 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
+Sunday                   512 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.28 % 
 ```
 
 
@@ -82,5 +86,5 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 29/11/2026 15:26:26 UTC
+ Last Updated on 30/11/2026 00:51:54 UTC
 <!--END_SECTION:waka-->
