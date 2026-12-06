@@ -28,28 +28,28 @@ These are the main tools I have developed for meta-omics analyses:
 #### Finally, some metrics about my coding routine:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C156%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C161%20hrs%204%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2041%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1966 commits        ██████░░░░░░░░░░░░░░░░░░░   24.22 % 
-🌆 Daytime                4197 commits        █████████████░░░░░░░░░░░░   51.71 % 
-🌃 Evening                1517 commits        █████░░░░░░░░░░░░░░░░░░░░   18.69 % 
-🌙 Night                  436 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.37 % 
+🌞 Morning                1898 commits        ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
+🌆 Daytime                4061 commits        █████████████░░░░░░░░░░░░   52.00 % 
+🌃 Evening                1449 commits        █████░░░░░░░░░░░░░░░░░░░░   18.55 % 
+🌙 Night                  402 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1398 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.23 % 
-Tuesday                  1918 commits        ██████░░░░░░░░░░░░░░░░░░░   23.63 % 
-Wednesday                2045 commits        ██████░░░░░░░░░░░░░░░░░░░   25.20 % 
-Thursday                 1134 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
-Friday                   1056 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
-Saturday                 57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
-Sunday                   508 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
+Monday                   1364 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.46 % 
+Tuesday                  1850 commits        ██████░░░░░░░░░░░░░░░░░░░   23.69 % 
+Wednesday                1943 commits        ██████░░░░░░░░░░░░░░░░░░░   24.88 % 
+Thursday                 1100 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.08 % 
+Friday                   1022 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
+Saturday                 57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.73 % 
+Sunday                   474 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.07 % 
 ```
 
 
@@ -57,15 +57,15 @@ Sunday                   508 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-YAML                     4 hrs 57 mins       ██████████████░░░░░░░░░░░   57.76 % 
-Python                   2 hrs 15 mins       ███████░░░░░░░░░░░░░░░░░░   26.33 % 
-Docker                   15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.00 % 
-Other                    14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.90 % 
-TSV                      14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.89 % 
+YAML                     2 hrs 40 mins       ███████████░░░░░░░░░░░░░░   42.70 % 
+Python                   2 hrs 14 mins       █████████░░░░░░░░░░░░░░░░   35.75 % 
+TSV                      25 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.80 % 
+Docker                   15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.10 % 
+reStructuredText         14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
 
 🐱‍💻 Projects: 
-ansible-puli             5 hrs 2 mins        ███████████████░░░░░░░░░░   58.61 % 
-KEGGCharter              3 hrs 33 mins       ██████████░░░░░░░░░░░░░░░   41.39 % 
+KEGGCharter              4 hrs 10 mins       █████████████████░░░░░░░░   66.38 % 
+ansible-puli             2 hrs 6 mins        ████████░░░░░░░░░░░░░░░░░   33.62 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -87,5 +87,5 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 05/12/2026 01:27:55 UTC
+ Last Updated on 06/12/2026 00:40:52 UTC
 <!--END_SECTION:waka-->
