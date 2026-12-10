@@ -28,28 +28,28 @@ These are the main tools I have developed for meta-omics analyses:
 #### Finally, some metrics about my coding routine:
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C164%20hrs%201%20min-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-1%2C165%20hrs%2049%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%20hr%2041%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-2%20hrs%2027%20mins-blue?style=flat)
 
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1946 commits        ██████░░░░░░░░░░░░░░░░░░░   24.16 % 
-🌆 Daytime                4170 commits        █████████████░░░░░░░░░░░░   51.78 % 
-🌃 Evening                1507 commits        █████░░░░░░░░░░░░░░░░░░░░   18.71 % 
-🌙 Night                  431 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.35 % 
+🌞 Morning                1984 commits        ██████░░░░░░░░░░░░░░░░░░░   24.13 % 
+🌆 Daytime                4246 commits        █████████████░░░░░░░░░░░░   51.64 % 
+🌃 Evening                1543 commits        █████░░░░░░░░░░░░░░░░░░░░   18.77 % 
+🌙 Night                  449 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.46 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1382 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
-Tuesday                  1907 commits        ██████░░░░░░░░░░░░░░░░░░░   23.68 % 
-Wednesday                2030 commits        ██████░░░░░░░░░░░░░░░░░░░   25.20 % 
-Thursday                 1127 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.99 % 
-Friday                   1048 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.01 % 
-Saturday                 57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.71 % 
-Sunday                   503 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.25 % 
+Monday                   1400 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.03 % 
+Tuesday                  1943 commits        ██████░░░░░░░░░░░░░░░░░░░   23.63 % 
+Wednesday                2090 commits        ██████░░░░░░░░░░░░░░░░░░░   25.42 % 
+Thursday                 1145 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.93 % 
+Friday                   1066 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
+Saturday                 57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.69 % 
+Sunday                   521 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.34 % 
 ```
 
 
@@ -57,40 +57,40 @@ Sunday                   503 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-Python                   3 hrs 33 mins       █████████░░░░░░░░░░░░░░░░   37.24 % 
-YAML                     2 hrs 25 mins       ██████░░░░░░░░░░░░░░░░░░░   25.40 % 
-TSV                      56 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.93 % 
-reStructuredText         33 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.75 % 
-XML                      25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.48 % 
+Python                   6 hrs 59 mins       ████████████░░░░░░░░░░░░░   47.46 % 
+YAML                     2 hrs 50 mins       █████░░░░░░░░░░░░░░░░░░░░   19.27 % 
+TSV                      54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.19 % 
+Other                    45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.15 % 
+reStructuredText         45 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.09 % 
 
 🐱‍💻 Projects: 
-KEGGCharter              7 hrs 21 mins       ███████████████████░░░░░░   76.91 % 
-ansible-puli             52 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.12 % 
-Bioinformatics tools     45 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.92 % 
-recognizer-cleaned-source19 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.48 % 
-reCOGnizer               14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.52 % 
+KEGGCharter              6 hrs 51 mins       ████████████░░░░░░░░░░░░░   46.52 % 
+reCOGnizer               3 hrs 21 mins       ██████░░░░░░░░░░░░░░░░░░░   22.78 % 
+Bioinformatics tools     2 hrs 49 mins       █████░░░░░░░░░░░░░░░░░░░░   19.17 % 
+ansible-puli             50 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.73 % 
+Galaxy server 2          25 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.88 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 45 mins (7.98%)
+⏱ AI Coding Time: 3 hrs 15 mins (22.1%)
 
-✍️ 1,822 lines written by AI, 1,714 lines written by hand (51.53% AI-written)
+✍️ 3,573 lines written by AI, 2,656 lines written by hand (57.36% AI-written)
 
-🔤 150,222 Input Tokens, 71,259 Output Tokens
+🔤 1,009,951 Input Tokens, 172,384 Output Tokens
 
-💵 $12.90 Estimated AI Cost This Week
+💵 $42.93 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 4 AI Prompts
+🧠 11 AI Sessions, 40 AI Prompts
 
-GPT                      1,822 lines         █████████████████████████   100.00 % 
+GPT                      3,573 lines         █████████████████████████   100.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 51.53% of written lines came from AI
-📚 Verbose Prompter — average 1,530 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 73.1% of changed lines were hand-edited
+⚖️ Balanced with AI — 57.36% of written lines came from AI
+📚 Verbose Prompter — average 5,087 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 66.55% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -106,5 +106,5 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 09/12/2026 04:08:29 UTC
+ Last Updated on 10/12/2026 08:05:04 UTC
 <!--END_SECTION:waka-->
