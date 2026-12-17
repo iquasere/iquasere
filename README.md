@@ -35,21 +35,21 @@ These are the main tools I have developed for meta-omics analyses:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1967 commits        ██████░░░░░░░░░░░░░░░░░░░   24.20 % 
-🌆 Daytime                4205 commits        █████████████░░░░░░░░░░░░   51.73 % 
-🌃 Evening                1519 commits        █████░░░░░░░░░░░░░░░░░░░░   18.69 % 
-🌙 Night                  437 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.38 % 
+🌞 Morning                1970 commits        ██████░░░░░░░░░░░░░░░░░░░   24.19 % 
+🌆 Daytime                4213 commits        █████████████░░░░░░░░░░░░   51.72 % 
+🌃 Evening                1523 commits        █████░░░░░░░░░░░░░░░░░░░░   18.70 % 
+🌙 Night                  439 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.39 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1395 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.16 % 
-Tuesday                  1923 commits        ██████░░░░░░░░░░░░░░░░░░░   23.66 % 
-Wednesday                2054 commits        ██████░░░░░░░░░░░░░░░░░░░   25.27 % 
-Thursday                 1136 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.98 % 
-Friday                   1054 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
+Monday                   1397 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.15 % 
+Tuesday                  1926 commits        ██████░░░░░░░░░░░░░░░░░░░   23.65 % 
+Wednesday                2060 commits        ██████░░░░░░░░░░░░░░░░░░░   25.29 % 
+Thursday                 1138 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.97 % 
+Friday                   1056 commits        ███░░░░░░░░░░░░░░░░░░░░░░   12.97 % 
 Saturday                 57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.70 % 
-Sunday                   509 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.26 % 
+Sunday                   511 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.27 % 
 ```
 
 
@@ -57,40 +57,22 @@ Sunday                   509 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-YAML                     3 hrs 55 mins       ████████████░░░░░░░░░░░░░   47.65 % 
-Python                   2 hrs 35 mins       ████████░░░░░░░░░░░░░░░░░   31.60 % 
-Markdown                 1 hr                ███░░░░░░░░░░░░░░░░░░░░░░   12.32 % 
-XML                      18 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.81 % 
-Text                     6 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.41 % 
+YAML                     3 hrs 30 mins       ███████████████████░░░░░░   75.54 % 
+Markdown                 50 mins             █████░░░░░░░░░░░░░░░░░░░░   18.04 % 
+Python                   10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.73 % 
+XML                      3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.43 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.56 % 
 
 🐱‍💻 Projects: 
-reCOGnizer               5 hrs 6 mins        ████████████████░░░░░░░░░   62.10 % 
-ansible-puli             2 hrs 27 mins       ███████░░░░░░░░░░░░░░░░░░   29.83 % 
-Bioinformatics tools     21 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.40 % 
-KEGGCharter              12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.50 % 
-recognizer-cleaned-source5 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.03 % 
+ansible-puli             2 hrs 27 mins       █████████████░░░░░░░░░░░░   52.80 % 
+reCOGnizer               1 hr 59 mins        ███████████░░░░░░░░░░░░░░   42.77 % 
+KEGGCharter              12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 22 mins (4.49%)
-
-✍️ 289 lines written by AI, 1,949 lines written by hand (12.91% AI-written)
-
-🔤 293,078 Input Tokens, 19,554 Output Tokens
-
-💵 $5.60 Estimated AI Cost This Week
-
-🧠 2 AI Sessions, 4 AI Prompts
-
-GPT                      289 lines           █████████████████████████   100.00 % 
-
-🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 12.91% of written lines came from AI
-📚 Verbose Prompter — average 3,386 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 92.43% of changed lines were hand-edited
+No AI Coding Activity Tracked This Week
 ```
 
 **I Mostly Code in Python** 
@@ -106,5 +88,5 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 17/12/2026 00:46:40 UTC
+ Last Updated on 17/12/2026 22:41:02 UTC
 <!--END_SECTION:waka-->
