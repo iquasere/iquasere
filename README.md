@@ -57,16 +57,15 @@ Sunday                   529 commits         ██░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-YAML                     1 hr 55 mins        ████████████████░░░░░░░░░   65.49 % 
-Markdown                 43 mins             ██████░░░░░░░░░░░░░░░░░░░   24.53 % 
-Python                   10 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-XML                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.24 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.89 % 
+YAML                     1 hr 5 mins         █████████████░░░░░░░░░░░░   52.19 % 
+Markdown                 43 mins             █████████░░░░░░░░░░░░░░░░   34.36 % 
+Python                   10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
+XML                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
+Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
 
 🐱‍💻 Projects: 
-reCOGnizer               1 hr 54 mins        ████████████████░░░░░░░░░   64.79 % 
-ansible-puli             49 mins             ███████░░░░░░░░░░░░░░░░░░   28.23 % 
-KEGGCharter              12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.99 % 
+reCOGnizer               1 hr 53 mins        ███████████████████████░░   90.21 % 
+KEGGCharter              12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.79 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -88,5 +87,5 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 18/12/2026 22:34:36 UTC
+ Last Updated on 19/12/2026 21:50:56 UTC
 <!--END_SECTION:waka-->
