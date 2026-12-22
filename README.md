@@ -35,21 +35,21 @@ These are the main tools I have developed for meta-omics analyses:
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                1857 commits        ██████░░░░░░░░░░░░░░░░░░░   24.35 % 
-🌆 Daytime                3981 commits        █████████████░░░░░░░░░░░░   52.20 % 
-🌃 Evening                1407 commits        █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
-🌙 Night                  381 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.00 % 
+🌞 Morning                1869 commits        ██████░░░░░░░░░░░░░░░░░░░   24.34 % 
+🌆 Daytime                4005 commits        █████████████░░░░░░░░░░░░   52.15 % 
+🌃 Evening                1419 commits        █████░░░░░░░░░░░░░░░░░░░░   18.48 % 
+🌙 Night                  387 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.04 % 
 ```
 📅 **I'm Most Productive on Wednesday** 
 
 ```text
-Monday                   1339 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.56 % 
-Tuesday                  1813 commits        ██████░░░░░░░░░░░░░░░░░░░   23.77 % 
-Wednesday                1886 commits        ██████░░░░░░░░░░░░░░░░░░░   24.73 % 
-Thursday                 1080 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.16 % 
-Friday                   998 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.09 % 
-Saturday                 57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.75 % 
-Sunday                   453 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.94 % 
+Monday                   1345 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.51 % 
+Tuesday                  1825 commits        ██████░░░░░░░░░░░░░░░░░░░   23.76 % 
+Wednesday                1904 commits        ██████░░░░░░░░░░░░░░░░░░░   24.79 % 
+Thursday                 1086 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.14 % 
+Friday                   1004 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
+Saturday                 57 commits          ░░░░░░░░░░░░░░░░░░░░░░░░░   00.74 % 
+Sunday                   459 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   05.98 % 
 ```
 
 
@@ -57,21 +57,35 @@ Sunday                   453 commits         █░░░░░░░░░░�
 
 ```text
 💬 Programming Languages: 
-YAML                     1 hr 5 mins         █████████████░░░░░░░░░░░░   52.19 % 
-Markdown                 43 mins             █████████░░░░░░░░░░░░░░░░   34.36 % 
-Python                   10 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.24 % 
-XML                      3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.61 % 
-Other                    1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   01.24 % 
+Other                    11 mins             █████████████████████████   99.84 % 
+YAML                     0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 
 🐱‍💻 Projects: 
-reCOGnizer               1 hr 53 mins        ███████████████████████░░   90.21 % 
-KEGGCharter              12 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.79 % 
+microCharter             11 mins             ████████████████████████░   96.67 % 
+Galaxy server            0 secs              █░░░░░░░░░░░░░░░░░░░░░░░░   03.17 % 
+ansible-puli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.16 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-No AI Coding Activity Tracked This Week
+⏱ AI Coding Time: 11 mins (99.84%)
+
+✍️ 0 lines written by AI, 0 lines written by hand (0% AI-written)
+
+🔤 214,946 Input Tokens, 22,533 Output Tokens
+
+💵 $6.70 Estimated AI Cost This Week
+
+🧠 2 AI Sessions, 2 AI Prompts
+
+GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
+
+🔎 AI Coding Insights:
+🧑‍💻 Mostly Hands-On — 0% of written lines came from AI
+📄 Detailed Prompter — average 624 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🚀 High AI Trust — 0% of changed lines were hand-edited
 ```
 
 **I Mostly Code in Python** 
@@ -87,5 +101,5 @@ JavaScript               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 22/12/2026 01:12:08 UTC
+ Last Updated on 22/12/2026 23:42:56 UTC
 <!--END_SECTION:waka-->
